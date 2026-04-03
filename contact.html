@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Drea's Flowers</title>
+    <style>
+        /* [Standard CSS] */
+        :root { --primary: #606c38; --secondary: #d4a373; --bg: #fefae0; --text: #283618; }
+        body { font-family: 'Helvetica Neue', Arial, sans-serif; margin: 0; background: #fff; }
+        nav { background: #fff; padding: 1.5rem; text-align: center; border-bottom: 1px solid #eee; }
+        nav .logo { font-size: 1.5rem; font-weight: bold; color: var(--primary); display: block; margin-bottom: 10px; text-decoration: none; }
+        nav a { margin: 0 15px; text-decoration: none; color: #555; text-transform: uppercase; font-size: 0.85rem; }
+        
+        .container { max-width: 1000px; margin: 50px auto; padding: 0 20px; display: flex; flex-wrap: wrap; gap: 50px; }
+        .info { flex: 1; min-width: 300px; }
+        .form-area { flex: 1.5; min-width: 300px; background: #fafafa; padding: 40px; border-radius: 15px; }
+        
+        /* Better Info Boxes */
+        input, textarea { width: 100%; padding: 15px; margin: 10px 0 20px 0; border: 2px solid #eee; border-radius: 8px; font-size: 1rem; box-sizing: border-box; transition: 0.3s; }
+        input:focus, textarea:focus { outline: none; border-color: var(--secondary); background: #fff; }
+        
+        button { background: var(--primary); color: white; border: none; padding: 15px 30px; border-radius: 8px; width: 100%; font-weight: bold; cursor: pointer; transition: 0.3s; }
+        button:hover { background: var(--text); transform: translateY(-2px); }
+        footer { text-align: center; padding: 40px; background: var(--text); color: white; }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">Drea's Flowers</a>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="items.html">Items</a>
+        <a href="location.html">Location</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="container">
+        <div class="info">
+            <h2 style="color: var(--primary);">Let's Chat</h2>
+            <p>Questions about a delivery? Or want to join our flower club? Reach out and we'll get back to you within 24 hours.</p>
+            <p><strong>Email:</strong> hello@dreasflowers.com</p>
+            <p><strong>Phone:</strong> (555) 010-9988</p>
+        </div>
+        <div class="form-area">
+            <form>
+                <label>Your Name</label>
+                <input type="text" placeholder="Full Name" required>
+                <label>Email Address</label>
+                <input type="email" placeholder="email@address.com" required>
+                <label>Message</label>
+                <textarea rows="5" placeholder="How can we help?"></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+    </div>
+    <footer>&copy; 2026 Drea's Flowers</footer>
+</body>
+</html
